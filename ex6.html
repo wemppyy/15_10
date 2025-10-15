@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .tooltip {
+                position: absolute;
+                background: #333;
+                color: #fff;
+                padding: 8px 12px;
+                border-radius: 4px;
+                font-size: 14px;
+                pointer-events: none;
+                z-index: 1000;
+                white-space: nowrap;
+            }
+            .tooltip::before {
+                content: "";
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                border: 6px solid transparent;
+            }
+            .tooltip.top::before {
+                bottom: -12px;
+                border-top-color: #333;
+            }
+            .tooltip.bottom::before {
+                top: -12px;
+                border-bottom-color: #333;
+            }
+        </style>
+    </head>
+    <body>
+        <button data-tooltip="Message 1" class="btn">Button 1</button>
+        <button
+            style="position: absolute; top: 50px"
+            data-tooltip="Message 2"
+            class="btn"
+        >
+            Button 2
+        </button>
+
+        <script src="ex6.js"></script>
+    </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .colors {
+        margin: 0 auto;
+        width: 300px;
+        height: 100px;
+        border: 1px solid black;
+    }
+    .color {
+        width: 100px;
+        height: 100px;
+        float: left;
+        border-radius: 50%;
+        background-color: gray;
+    }
+    .color.active.first {
+        background-color: red;
+    }
+    .color.second.active {
+        background-color: yellow;
+    }
+    .color.third.active {
+        background-color: green;
+    }
+    .next {
+        display: block;
+        margin: 20px auto;
+    }
+</style>
+<body>
+    <div class="colors">
+        <div class="color active first" id="first"></div>
+        <div class="color second" id="second"></div>
+        <div class="color third" id="third"></div>
+    </div>
+    <button class="next" id="next">Next</button>
+    <script src="ex4.js"></script>
+</body>
+</html>
